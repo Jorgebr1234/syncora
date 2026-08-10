@@ -31,7 +31,7 @@ O aplicativo resolve o problema de processos manuais de registro de ponto e soli
 
 ```bash
 # 1. Clone este repositório
-$ git clone [https://github.com/SEU_USUARIO/syncora.git](https://github.com/SEU_USUARIO/syncora.git)
+$ git clone [https://github.com/Jorgebr1234/syncora.git](https://github.com/Jorgebr1234/syncora.git)
 
 # 2. Abra a pasta no Android Studio
 # 3. Aguarde o download das dependências do Gradle
