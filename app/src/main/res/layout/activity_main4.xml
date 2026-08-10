@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/walls_cora"
+    tools:context=".MainActivity4">
+
+    <EditText
+        android:id="@+id/data"
+        android:layout_marginTop="25dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#ffffff"
+        android:textColorHint="#ffffff"
+        android:hint="Digite a data"
+        android:inputType="date"/>
+
+    <EditText
+        android:id="@+id/motivo"
+        android:layout_width="match_parent"
+        android:layout_height="250dp"
+        android:textColor="#ffffff"
+        android:textColorHint="#ffffff"
+        android:hint="Digite o motivo"/>
+
+    <Button
+        android:id="@+id/enviar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="185dp"
+        android:text="Enviar"
+        app:backgroundTint="#1E293B" />
+
+</LinearLayout>

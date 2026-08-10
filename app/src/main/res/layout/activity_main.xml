@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/walls_cora"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_marginTop="35dp"
+        android:textColor="#00ffff"
+        android:background="@drawable/bg_textview"
+        android:fontFamily="roboto"
+        android:textStyle="bold"
+        android:text="@string/app_name"
+        android:textAlignment="center"
+        android:textSize="40sp"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent">
+    </TextView>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email"
+        app:boxStrokeColor="#00ffff"
+        app:hintTextColor="#00ffff"
+        app:boxStrokeWidth="2dp"
+        app:boxBackgroundMode="none"
+        app:endIconMode="none"
+        android:layout_marginTop="135dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textEmailAddress"
+            android:textColor="#ffffff"
+            android:textColorHint="#808080"
+            android:backgroundTint="#00ffff"
+            android:padding="10dp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Campo de Senha -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Senha"
+        app:endIconMode="password_toggle"
+        app:endIconTint="#00ffff"
+        app:boxStrokeColor="#00ffff"
+        app:hintTextColor="#00ffff"
+        app:boxStrokeWidth="2dp"
+        app:boxBackgroundMode="none"
+        android:layout_marginTop="20dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/senha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textPassword"
+            android:textColor="#ffffff"
+            android:textColorHint="#808080"
+            android:backgroundTint="#00ffff"
+            android:padding="10dp" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent">
+
+        <Button
+            android:id="@+id/entrar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="35dp"
+            android:layout_weight="1"
+            app:backgroundTint="#1E293B"
+            android:text="Entrar com conta">
+        </Button>
+
+        <Button
+            android:id="@+id/btnsenha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:backgroundTint="#1e293b"
+            android:text="Recpuperar senha">
+        </Button>
+
+    </LinearLayout>
+
+</LinearLayout>
