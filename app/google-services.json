@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "603431581922",
+    "project_id": "syncora-f164d",
+    "storage_bucket": "syncora-f164d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:603431581922:android:faf7dbcdaba6715ebdc6bb",
+        "android_client_info": {
+          "package_name": "com.example.sistemadeponto"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1ClsA1JNEiYr6Y9Wb7vB6JYfunrjL9UQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:background="@drawable/walls_cora"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity5">
+
+    <TextView
+        android:paddingTop="35dp"
+        android:text="Insira a senha nova:"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:background="#1e293b"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent">
+    </TextView>
+
+    <EditText
+        android:id="@+id/novasenha"
+        android:layout_width="match_parent"
+        android:layout_height="350dp">
+    </EditText>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
