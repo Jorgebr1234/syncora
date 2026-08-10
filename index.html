@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Administrativo - Sistema de Ponto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Painel Administrativo</h1>
+
+    <!-- 🔹 CRIAR FUNCIONÁRIO -->
+    <div class="card">
+        <h2>Criar Funcionário</h2>
+
+        <input type="email" id="email" placeholder="Email do funcionário">
+        <input type="password" id="senha" placeholder="Senha">
+
+        <button onclick="criarUsuario()">Criar Funcionário</button>
+    </div>
+
+
+    <!-- 🔹 VER OCORRÊNCIAS -->
+    <div class="card">
+        <h2>Consultar Ocorrências</h2>
+
+        <input type="email" id="emailBuscaOcorrencia" placeholder="Email do funcionário">
+        <button onclick="carregarOcorrencias()">Buscar Ocorrências</button>
+
+        <div id="listaOcorrencias"></div>
+    </div>
+
+
+    <!-- 🔹 VER ESPELHO DE PONTO -->
+    <div class="card">
+        <h2>Espelho de Ponto</h2>
+
+        <input type="email" id="emailBuscaPonto" placeholder="Email do funcionário">
+        <button onclick="adicionarPontoManual()">Adicionar Ponto Manual</button>
+        <button onclick="carregarPontos()">Buscar Pontos</button>
+
+        <div id="listaPontos"></div>
+    </div>
+
+
+    <!-- 🔥 IMPORTA O JS -->
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
